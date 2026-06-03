@@ -1,0 +1,23 @@
+.card {
+  background-color: #16213e;
+  border-radius: 8px;
+  padding: 20px;
+  width: 250px;
+  color: white;
+}
+
+.nome {
+  color: #e94560;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.link {
+  display: inline-block;
+  margin-top: 10px;
+  color: white;
+  background-color: #e94560;
+  padding: 6px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+}

@@ -1,0 +1,26 @@
+.container {
+  padding: 30px;
+  background-color: #0f3460;
+  min-height: 100vh;
+  color: white;
+}
+
+.nome {
+  color: #e94560;
+  font-size: 32px;
+}
+
+.info {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.voltar {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: white;
+  background-color: #e94560;
+  padding: 6px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+}
